@@ -20,7 +20,7 @@ function getComputerChoice() {
 
 function getHumanChoice() {
     let choice = prompt("rock, paper, scissors? ");
-    return choice;
+    return choice.toLowerCase();
 }
 
 let humanScore = 0;
