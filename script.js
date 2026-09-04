@@ -13,3 +13,12 @@ function getComputerChoice() {
         case 2: return "scissors";
     }
 }
+
+//Create a function named getHumanChoice
+//initialize a variable that will get the user input
+//return the variable
+
+function getHumanChoice(){
+    let choice = prompt("rock, paper, scissors? ");
+    return choice;
+}
