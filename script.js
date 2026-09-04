@@ -18,10 +18,41 @@ function getComputerChoice() {
 //initialize a variable that will get the user input
 //return the variable
 
-function getHumanChoice(){
+function getHumanChoice() {
     let choice = prompt("rock, paper, scissors? ");
     return choice;
 }
 
 let humanScore = 0;
 let computerScore = 0;
+
+//Create function to play a single round
+//Declare 2 parameters for human choice and computer choice
+//Use if-else statements to compare values
+//Make human choice case insensitive with .toLowerCase() method
+//Increment the round winner's score
+//Display win or lose
+
+function playRound(computerChoice,humanChoice) {
+    if(computerChoice === humanChoice){
+        console.log("It's a draw");
+    } else if (computerChoice === 'rock' && humanChoice === 'scissors'){
+        console.log("You lose");
+        computerScore++;
+    } else if (computerChoice === 'rock' && humanChoice === 'paper'){
+        console.log("You win!");
+        humanScore++;
+    } else if (computerChoice === 'paper' && humanChoice === 'rock'){
+        console.log("You lose");
+        computerScore++;
+    } else if (computerChoice === 'paper' && humanChoice === 'scissors'){
+        console.log("You win!");
+        humanScore++
+    } else if (computerChoice === 'scissors' && humanChoice === 'paper'){
+        console.log("You lose");
+        computerScore++;
+    } else if (computerChoice === 'scissors' && humanChoice === 'rock'){
+        console.log("You win!");
+        humanScore++;
+    }
+}
