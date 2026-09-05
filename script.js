@@ -23,9 +23,6 @@ function getHumanChoice() {
     return choice.toLowerCase();
 }
 
-let humanScore = 0;
-let computerScore = 0;
-
 //Create function to play a single round
 //Declare 2 parameters for human choice and computer choice
 //Use if-else statements to compare values
@@ -33,26 +30,34 @@ let computerScore = 0;
 //Increment the round winner's score
 //Display win or lose
 
-function playRound(computerChoice,humanChoice) {
-    if(computerChoice === humanChoice){
-        console.log("It's a draw");
-    } else if (computerChoice === 'rock' && humanChoice === 'scissors'){
-        console.log("You lose");
-        computerScore++;
-    } else if (computerChoice === 'rock' && humanChoice === 'paper'){
-        console.log("You win!");
-        humanScore++;
-    } else if (computerChoice === 'paper' && humanChoice === 'rock'){
-        console.log("You lose");
-        computerScore++;
-    } else if (computerChoice === 'paper' && humanChoice === 'scissors'){
-        console.log("You win!");
-        humanScore++
-    } else if (computerChoice === 'scissors' && humanChoice === 'paper'){
-        console.log("You lose");
-        computerScore++;
-    } else if (computerChoice === 'scissors' && humanChoice === 'rock'){
-        console.log("You win!");
-        humanScore++;
+
+//Move the playRound function and score variables inside the playGame function
+function playGame() {
+    
+    let humanScore = 0;
+    let computerScore = 0;
+
+    function playRound(computerChoice,humanChoice) {
+        if(computerChoice === humanChoice){
+            console.log("It's a draw");
+        } else if (computerChoice === 'rock' && humanChoice === 'scissors'){
+            console.log("You lose");
+            computerScore++;
+        } else if (computerChoice === 'rock' && humanChoice === 'paper'){
+            console.log("You win!");
+            humanScore++;
+        } else if (computerChoice === 'paper' && humanChoice === 'rock'){
+            console.log("You lose");
+            computerScore++;
+        } else if (computerChoice === 'paper' && humanChoice === 'scissors'){
+            console.log("You win!");
+            humanScore++
+        } else if (computerChoice === 'scissors' && humanChoice === 'paper'){
+            console.log("You lose");
+            computerScore++;
+        } else if (computerChoice === 'scissors' && humanChoice === 'rock'){
+            console.log("You win!");
+            humanScore++;
+        }
     }
 }
