@@ -62,4 +62,13 @@ function playGame() {
             humanScore++;
         }
     }
+    
+    playRound(computerSelection, humanSelection);
+    resetValue();
+}
+
+//this will clear the value of humanSelection and computerSelection variables
+function resetValue() {
+    humanSelection = "";
+    computerSelection ="";
 }
