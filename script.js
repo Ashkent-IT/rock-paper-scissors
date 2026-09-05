@@ -30,6 +30,8 @@ function getHumanChoice() {
 //Increment the round winner's score
 //Display win or lose
 
+let humanSelection = getHumanChoice();
+let computerSelection = getComputerChoice();
 
 //Move the playRound function and score variables inside the playGame function
 function playGame() {
