@@ -26,35 +26,42 @@ function getHumanChoice() {
 //Move the playRound function and score variables inside the playGame function
 function playGame() {
     
-    let humanSelection = getHumanChoice();
-    let computerSelection = getComputerChoice();
     let humanScore = 0;
     let computerScore = 0;
 
-    function playRound(computerChoice,humanChoice) {
-        if(computerChoice === humanChoice){
+    function playRound() {
+
+        let humanSelection = getHumanChoice();
+        let computerSelection = getComputerChoice();
+
+        if(computerSelection === humanSelection){
             console.log("It's a draw");
-        } else if (computerChoice === 'rock' && humanChoice === 'scissors'){
+        } else if (computerSelection === 'rock' && humanSelection === 'scissors'){
             console.log("You lose");
             computerScore++;
-        } else if (computerChoice === 'rock' && humanChoice === 'paper'){
+        } else if (computerSelection === 'rock' && humanSelection === 'paper'){
             console.log("You win!");
             humanScore++;
-        } else if (computerChoice === 'paper' && humanChoice === 'rock'){
+        } else if (computerSelection === 'paper' && humanSelection === 'rock'){
             console.log("You lose");
             computerScore++;
-        } else if (computerChoice === 'paper' && humanChoice === 'scissors'){
+        } else if (computerSelection=== 'paper' && humanSelection === 'scissors'){
             console.log("You win!");
             humanScore++
-        } else if (computerChoice === 'scissors' && humanChoice === 'paper'){
+        } else if (computerSelection === 'scissors' && humanSelection === 'paper'){
             console.log("You lose");
             computerScore++;
-        } else if (computerChoice === 'scissors' && humanChoice === 'rock'){
+        } else if (computerSelection === 'scissors' && humanSelection === 'rock'){
             console.log("You win!");
             humanScore++;
         }
     }
     
-    playRound(computerSelection, humanSelection);
-    resetValue();
+    playRound();
+    playRound();
+    playRound();
+    playRound();
+    playRound();
 }
+
+playGame();
