@@ -28,6 +28,7 @@ function playGame() {
     
     let humanScore = 0;
     let computerScore = 0;
+    let round = 1
 
     function playRound() {
 
@@ -35,25 +36,39 @@ function playGame() {
         let computerSelection = getComputerChoice();
 
         if(computerSelection === humanSelection){
-            console.log("It's a draw");
+            console.log(`Round ${round}: It's a draw`);
+            console.log(`computer: ${computerSelection} | you chose: ${humanSelection}`);
+            round++;
         } else if (computerSelection === 'rock' && humanSelection === 'scissors'){
-            console.log("You lose");
+            console.log(`Round ${round}: You lose`);
+            console.log(`computer: ${computerSelection} | you chose: ${humanSelection}`);
             computerScore++;
+            round++;
         } else if (computerSelection === 'rock' && humanSelection === 'paper'){
-            console.log("You win!");
+            console.log(`Round ${round}: You win!`);
+            console.log(`computer: ${computerSelection} | you chose: ${humanSelection}`);
             humanScore++;
+            round++;
         } else if (computerSelection === 'paper' && humanSelection === 'rock'){
-            console.log("You lose");
+            console.log(`Round ${round}: You lose`);
+            console.log(`computer: ${computerSelection} | you chose: ${humanSelection}`);
             computerScore++;
+            round++;
         } else if (computerSelection=== 'paper' && humanSelection === 'scissors'){
-            console.log("You win!");
+            console.log(`Round ${round}: You win!`);
+            console.log(`computer: ${computerSelection} | you chose: ${humanSelection}`);
             humanScore++
+            round++;
         } else if (computerSelection === 'scissors' && humanSelection === 'paper'){
-            console.log("You lose");
+            console.log(`Round ${round}: You lose`);
+            console.log(`computer: ${computerSelection} | you chose: ${humanSelection}`);
             computerScore++;
+            round++;
         } else if (computerSelection === 'scissors' && humanSelection === 'rock'){
-            console.log("You win!");
+            console.log(`Round ${round}: You win!`);
+            console.log(`computer: ${computerSelection} | you chose: ${humanSelection}`);
             humanScore++;
+            round++;
         }
     }
     
